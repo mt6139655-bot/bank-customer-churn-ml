@@ -1,0 +1,7 @@
+Dataset,Model,Accuracy,Precision,Recall,F1-score
+BankChurners,Random Forest,0.9413,0.7784,0.8862,0.8288
+BankChurners,SVM,0.9191,0.693,0.8892,0.779
+BankChurners,Logistic Regression,0.8425,0.5057,0.8154,0.6243
+BankChurn,Random Forest,0.8155,0.5341,0.7322,0.6176
+BankChurn,SVM,0.7675,0.4571,0.7592,0.5706
+BankChurn,Logistic Regression,0.761,0.4485,0.7592,0.5639

@@ -1,0 +1,430 @@
+{
+  "split": {
+    "BankChurn": {
+      "records": 10000,
+      "train": 8000,
+      "test": 2000,
+      "test_stayed": 1593,
+      "test_churned": 407
+    },
+    "BankChurners": {
+      "records": 10127,
+      "train": 8101,
+      "test": 2026,
+      "test_stayed": 1701,
+      "test_churned": 325
+    }
+  },
+  "test": [
+    {
+      "Dataset": "BankChurn",
+      "Model": "Logistic Regression",
+      "Version": "Before tuning",
+      "Accuracy": 0.8405,
+      "Precision": 0.7115384615384616,
+      "Recall": 0.36363636363636365,
+      "F1-score": 0.4813008130081301,
+      "CM": [
+        [
+          1533,
+          60
+        ],
+        [
+          259,
+          148
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "Logistic Regression",
+      "Version": "After tuning",
+      "Accuracy": 0.761,
+      "Precision": 0.44847605224963716,
+      "Recall": 0.7592137592137592,
+      "F1-score": 0.5638686131386861,
+      "CM": [
+        [
+          1213,
+          380
+        ],
+        [
+          98,
+          309
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "Random Forest",
+      "Version": "Before tuning",
+      "Accuracy": 0.8625,
+      "Precision": 0.764,
+      "Recall": 0.4692874692874693,
+      "F1-score": 0.5814307458143074,
+      "CM": [
+        [
+          1534,
+          59
+        ],
+        [
+          216,
+          191
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "Random Forest",
+      "Version": "After tuning",
+      "Accuracy": 0.8155,
+      "Precision": 0.5340501792114696,
+      "Recall": 0.7321867321867321,
+      "F1-score": 0.6176165803108808,
+      "CM": [
+        [
+          1333,
+          260
+        ],
+        [
+          109,
+          298
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "SVM",
+      "Version": "Before tuning",
+      "Accuracy": 0.8625,
+      "Precision": 0.8586956521739131,
+      "Recall": 0.3882063882063882,
+      "F1-score": 0.5346869712351946,
+      "CM": [
+        [
+          1567,
+          26
+        ],
+        [
+          249,
+          158
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "SVM",
+      "Version": "After tuning",
+      "Accuracy": 0.7675,
+      "Precision": 0.45710059171597633,
+      "Recall": 0.7592137592137592,
+      "F1-score": 0.5706371191135734,
+      "CM": [
+        [
+          1226,
+          367
+        ],
+        [
+          98,
+          309
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Logistic Regression",
+      "Version": "Before tuning",
+      "Accuracy": 0.8998025666337611,
+      "Precision": 0.7675438596491229,
+      "Recall": 0.5384615384615384,
+      "F1-score": 0.6329113924050633,
+      "CM": [
+        [
+          1648,
+          53
+        ],
+        [
+          150,
+          175
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Logistic Regression",
+      "Version": "After tuning",
+      "Accuracy": 0.8425468904244817,
+      "Precision": 0.5057251908396947,
+      "Recall": 0.8153846153846154,
+      "F1-score": 0.624263839811543,
+      "CM": [
+        [
+          1442,
+          259
+        ],
+        [
+          60,
+          265
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Random Forest",
+      "Version": "Before tuning",
+      "Accuracy": 0.9531095755182626,
+      "Precision": 0.9356060606060606,
+      "Recall": 0.76,
+      "F1-score": 0.8387096774193549,
+      "CM": [
+        [
+          1684,
+          17
+        ],
+        [
+          78,
+          247
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Random Forest",
+      "Version": "After tuning",
+      "Accuracy": 0.941263573543929,
+      "Precision": 0.7783783783783784,
+      "Recall": 0.8861538461538462,
+      "F1-score": 0.8287769784172662,
+      "CM": [
+        [
+          1619,
+          82
+        ],
+        [
+          37,
+          288
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "SVM",
+      "Version": "Before tuning",
+      "Accuracy": 0.9363277393879565,
+      "Precision": 0.8951612903225806,
+      "Recall": 0.683076923076923,
+      "F1-score": 0.774869109947644,
+      "CM": [
+        [
+          1675,
+          26
+        ],
+        [
+          103,
+          222
+        ]
+      ]
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "SVM",
+      "Version": "After tuning",
+      "Accuracy": 0.9190523198420533,
+      "Precision": 0.6930455635491607,
+      "Recall": 0.8892307692307693,
+      "F1-score": 0.7789757412398922,
+      "CM": [
+        [
+          1573,
+          128
+        ],
+        [
+          36,
+          289
+        ]
+      ]
+    }
+  ],
+  "cv": [
+    {
+      "Dataset": "BankChurn",
+      "Model": "Logistic Regression",
+      "Version": "Before tuning",
+      "Recall mean": 0.37177914110429444,
+      "Recall std": 0.021811520042492247,
+      "F1 mean": 0.4858497860543771,
+      "F1 std": 0.020679813010801892
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "Logistic Regression",
+      "Version": "After tuning",
+      "Recall mean": 0.7533742331288342,
+      "Recall std": 0.027063490797684393,
+      "F1 mean": 0.5620491161874009,
+      "F1 std": 0.010817711740575563
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "Random Forest",
+      "Version": "Before tuning",
+      "Recall mean": 0.46871165644171775,
+      "Recall std": 0.02780434157944703,
+      "F1 mean": 0.5745643706323771,
+      "F1 std": 0.02791898372785957
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "Random Forest",
+      "Version": "After tuning",
+      "Recall mean": 0.7196319018404908,
+      "Recall std": 0.042663407731812805,
+      "F1 mean": 0.6055610290034732,
+      "F1 std": 0.018196827898935702
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "SVM",
+      "Version": "Before tuning",
+      "Recall mean": 0.3809815950920245,
+      "Recall std": 0.026344675525869797,
+      "F1 mean": 0.5166667949504534,
+      "F1 std": 0.028096332528443936
+    },
+    {
+      "Dataset": "BankChurn",
+      "Model": "SVM",
+      "Version": "After tuning",
+      "Recall mean": 0.7687116564417178,
+      "Recall std": 0.031016502232551018,
+      "F1 mean": 0.5765704324222517,
+      "F1 std": 0.012683162061747565
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Logistic Regression",
+      "Version": "Before tuning",
+      "Recall mean": 0.5852785145888595,
+      "Recall std": 0.021620832517245777,
+      "F1 mean": 0.6633031568904609,
+      "F1 std": 0.012266608134568766
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Logistic Regression",
+      "Version": "After tuning",
+      "Recall mean": 0.8648541114058356,
+      "Recall std": 0.02250769025079675,
+      "F1 mean": 0.6226642629596685,
+      "F1 std": 0.008632072223233119
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Random Forest",
+      "Version": "Before tuning",
+      "Recall mean": 0.7742381373415856,
+      "Recall std": 0.03731235807867316,
+      "F1 mean": 0.8428350518729839,
+      "F1 std": 0.028274617438587352
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "Random Forest",
+      "Version": "After tuning",
+      "Recall mean": 0.9232183908045977,
+      "Recall std": 0.01854900285262166,
+      "F1 mean": 0.8502546709459835,
+      "F1 std": 0.020001229815591968
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "SVM",
+      "Version": "Before tuning",
+      "Recall mean": 0.6935956380783967,
+      "Recall std": 0.028660049471836934,
+      "F1 mean": 0.7715234453479713,
+      "F1 std": 0.01953336276377655
+    },
+    {
+      "Dataset": "BankChurners",
+      "Model": "SVM",
+      "Version": "After tuning",
+      "Recall mean": 0.9001797819039197,
+      "Recall std": 0.025380276956298246,
+      "F1 mean": 0.78133905131291,
+      "F1 std": 0.014694253101915924
+    }
+  ],
+  "importances": {
+    "BankChurn": {
+      "Age": 0.2952,
+      "NumOfProducts_2": 0.1602,
+      "Balance": 0.1181,
+      "NumOfProducts_1": 0.0643,
+      "EstimatedSalary": 0.0623,
+      "CreditScore": 0.0588,
+      "IsActiveMember": 0.0504,
+      "NumOfProducts_3": 0.0493,
+      "Geography_Germany": 0.0365,
+      "Tenure": 0.0355
+    },
+    "BankChurners": {
+      "Total_Trans_Ct": 0.2263,
+      "Total_Trans_Amt": 0.2194,
+      "Total_Revolving_Bal": 0.1254,
+      "Total_Ct_Chng_Q4_Q1": 0.1063,
+      "Avg_Utilization_Ratio": 0.0669,
+      "Total_Amt_Chng_Q4_Q1": 0.058,
+      "Total_Relationship_Count": 0.051,
+      "Months_Inactive_12_mon": 0.0295,
+      "Credit_Limit": 0.0269,
+      "Contacts_Count_12_mon": 0.0217
+    }
+  },
+  "best_params": {
+    "BankChurn": {
+      "Logistic Regression": {
+        "model__C": 0.1,
+        "model__class_weight": "balanced",
+        "model__penalty": "l1",
+        "model__solver": "liblinear"
+      },
+      "Random Forest": {
+        "model__class_weight": "balanced",
+        "model__max_depth": 10,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 4,
+        "model__min_samples_split": 2,
+        "model__n_estimators": 100
+      },
+      "SVM": {
+        "model__C": 0.1,
+        "model__class_weight": "balanced",
+        "model__gamma": 0.1,
+        "model__kernel": "rbf"
+      }
+    },
+    "BankChurners": {
+      "Logistic Regression": {
+        "model__C": 0.01,
+        "model__class_weight": "balanced",
+        "model__penalty": "l1",
+        "model__solver": "liblinear"
+      },
+      "Random Forest": {
+        "model__class_weight": "balanced",
+        "model__max_depth": 10,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 4,
+        "model__min_samples_split": 2,
+        "model__n_estimators": 200
+      },
+      "SVM": {
+        "model__C": 1,
+        "model__class_weight": "balanced",
+        "model__gamma": "scale",
+        "model__kernel": "rbf"
+      }
+    }
+  }
+}
